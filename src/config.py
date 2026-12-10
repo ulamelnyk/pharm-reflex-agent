@@ -5,7 +5,7 @@ class Settings(BaseSettings):
     # LLM provider selection: "gemini" (cloud API) or "ollama" (local on Mac)
     llm_provider: str = "gemini"
     ollama_model: str = "qwen2.5:7b"
-    gemini_model: str = "gemini-2.5-flash"
+    gemini_model: str = "gemini-3.5-flash-lite"
     google_api_key: str = ""
 
     # Email for NCBI PubMed API (required by NCBI usage policy)
