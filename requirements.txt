@@ -1,0 +1,15 @@
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-ollama>=0.2.0
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+rdkit>=2024.3.5
+biopython>=1.84
+chembl-webresource-client>=0.10.9
+chromadb>=0.5.0
+streamlit>=1.39.0
+python-dotenv>=1.0.1
+pandas>=2.2.0
+plotly>=5.24.0
